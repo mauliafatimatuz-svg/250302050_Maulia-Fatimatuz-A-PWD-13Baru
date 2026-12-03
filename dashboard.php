@@ -88,7 +88,8 @@ $total = $data['total'] ?? 0;
         </div>
 
         <a href="data.php" class="btn btn-biru">Lihat Data Anggota</a>
-        <a href="form_anggota.php" class="btn btn-hijau">+ Tambah Anggota</a>
+        <a href="form_anggota.php" class="btn btn-hijau">+ Tambah Anggota</a><br><br>
+        <a href="logout.php">Logout</a>
     </div>
 
 </body>
